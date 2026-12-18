@@ -1,0 +1,6 @@
+{
+  "name": "IncidentIQ — AI-Powered Incident Response Agent",
+  "description": "AI-Powered Incident Response Agent for identifying, investigating, and resolving recurring technical incidents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
